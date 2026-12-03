@@ -1,0 +1,37 @@
+{
+  "Régression logistique": {
+    "roc_auc_cv": 0.847,
+    "roc_auc_test": 0.846,
+    "recall": 0.797,
+    "precision": 0.507,
+    "f1": 0.62
+  },
+  "Random Forest": {
+    "roc_auc_cv": 0.845,
+    "roc_auc_test": 0.841,
+    "recall": 0.759,
+    "precision": 0.529,
+    "f1": 0.623
+  },
+  "XGBoost": {
+    "roc_auc_cv": 0.846,
+    "roc_auc_test": 0.843,
+    "recall": 0.778,
+    "precision": 0.523,
+    "f1": 0.626
+  },
+  "meilleur_modele": "Régression logistique",
+  "seuil_retenu": 0.54,
+  "au_seuil_retenu": {
+    "recall": 0.77,
+    "precision": 0.534,
+    "f1": 0.631
+  },
+  "top_variables": [
+    "Contract_Month-to-month",
+    "tenure",
+    "OnlineSecurity_No",
+    "InternetService_Fiber optic",
+    "MonthlyCharges"
+  ]
+}
